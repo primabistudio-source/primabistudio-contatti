@@ -2,149 +2,195 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#eee6d9">
-  <title>primabistudio | Restiamo in contatto</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>primabistudio | Contatti</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    body {
-      background: #eee6d9;
-      color: #743b42;
-      font-family: Arial, sans-serif;
-      min-height: 100vh;
-      padding: 35px 20px;
-    }
+body {
+  background: #eee8dc;
+  color: #713943;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 30px 22px;
+}
 
-    .container {
-      max-width: 430px;
-      margin: auto;
-      text-align: center;
-    }
+.container {
+  max-width: 430px;
+  margin: auto;
+  text-align: center;
+}
 
-    .logo {
-      font-family: Georgia, serif;
-      font-size: 43px;
-      font-style: italic;
-      margin: 35px 0 8px;
-      letter-spacing: -2px;
-    }
+.logo {
+  font-family: Georgia, serif;
+  font-size: 46px;
+  font-style: italic;
+  letter-spacing: -2px;
+  margin-top: 45px;
+  color: #713943;
+}
 
-    .subtitle {
-      font-size: 10px;
-      letter-spacing: 3px;
-      margin-bottom: 35px;
-    }
+.logo span {
+  color: #91b8c5;
+}
 
-    .line {
-      width: 45px;
-      height: 2px;
-      background: #b87970;
-      margin: 0 auto 30px;
-    }
+.subtitle {
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-top: 12px;
+  color: #806b5e;
+}
 
-    h1 {
-      font-family: Georgia, serif;
-      font-size: 30px;
-      font-weight: normal;
-      margin-bottom: 12px;
-    }
+.decoration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  margin: 36px auto 28px;
+}
 
-    .description {
-      font-size: 14px;
-      line-height: 1.7;
-      margin-bottom: 35px;
-      color: #806b5e;
-    }
+.decoration span {
+  height: 2px;
+  width: 35px;
+  background: #91b8c5;
+}
 
-    .links {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
+.decoration i {
+  width: 8px;
+  height: 8px;
+  background: #713943;
+  transform: rotate(45deg);
+}
 
-    .links a {
-      display: block;
-      padding: 17px;
-      background: #743b42;
-      color: #eee6d9;
-      text-decoration: none;
-      border-radius: 3px;
-      font-size: 14px;
-      letter-spacing: 0.5px;
-      transition: 0.2s;
-    }
+h1 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 32px;
+  margin-bottom: 13px;
+}
 
-    .links a:hover {
-      background: #96545a;
-      transform: translateY(-2px);
-    }
+.description {
+  color: #806b5e;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
 
-    footer {
-      margin-top: 45px;
-      font-size: 11px;
-      letter-spacing: 2px;
-      color: #806b5e;
-    }
-  </style>
+.label {
+  display: inline-block;
+  background: #d7e5e6;
+  color: #536f78;
+  font-size: 9px;
+  letter-spacing: 2px;
+  padding: 9px 15px;
+  margin-bottom: 25px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 55px;
+  background: #713943;
+  color: #eee8dc;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: .25s;
+  border: 1px solid #713943;
+}
+
+.links a:hover {
+  background: #91b8c5;
+  color: #713943;
+  border-color: #91b8c5;
+  transform: translateY(-2px);
+}
+
+.links a:nth-child(even) {
+  background: transparent;
+  color: #713943;
+}
+
+.links a:nth-child(even):hover {
+  background: #d7e5e6;
+}
+
+footer {
+  margin-top: 45px;
+  color: #806b5e;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.footer-line {
+  width: 30px;
+  height: 2px;
+  background: #91b8c5;
+  margin: 0 auto 15px;
+}
+</style>
 </head>
 
 <body>
-  <main class="container">
+<main class="container">
 
-    <div class="logo">primabistudio</div>
+  <div class="logo">prima<span>bi</span>studio</div>
 
-    <div class="subtitle">
-      INTERIOR DESIGN · PROGETTAZIONE · RESTYLING
-    </div>
+  <div class="subtitle">
+    INTERIOR DESIGN · PROGETTAZIONE · RESTYLING
+  </div>
 
-    <div class="line"></div>
+  <div class="decoration">
+    <span></span><i></i><span></span>
+  </div>
 
-    <h1>Restiamo in contatto.</h1>
+  <h1>Restiamo in contatto.</h1>
 
-    <p class="description">
-      Due visioni, un unico modo di immaginare gli spazi.
-      Scopri il nostro mondo e contattaci.
-    </p>
+  <p class="description">
+    Le idee prendono forma quando iniziano gli incontri.
+    Scopri il nostro mondo e raccontaci il tuo progetto.
+  </p>
 
-    <div class="links">
+  <div class="label">SCOPRI · CONTATTA · IMMAGINA</div>
 
-      <a href="https://www.instagram.com/INSERISCI_PROFILO/"
-         target="_blank">
-        Instagram
-      </a>
+  <div class="links">
 
-      <a href="https://INSERISCI_IL_TUO_SITO.it"
-         target="_blank">
-        Visita il nostro sito
-      </a>
+    <a href="https://www.instagram.com/INSERISCI_PROFILO/"
+       target="_blank">Instagram ↗</a>
 
-      <a href="https://wa.me/39NUMERO"
-         target="_blank">
-        Scrivici su WhatsApp
-      </a>
+    <a href="https://INSERISCI_IL_TUO_SITO.it"
+       target="_blank">Il nostro sito ↗</a>
 
-      <a href="mailto:INSERISCI_EMAIL">
-        Inviaci un'email
-      </a>
+    <a href="https://wa.me/39NUMERO"
+       target="_blank">Scrivici su WhatsApp ↗</a>
 
-      <a href="tel:+39NUMERO">
-        Chiamaci
-      </a>
+    <a href="mailto:INSERISCI_EMAIL">
+       Inviaci un'email ↗</a>
 
-    </div>
+    <a href="tel:+39NUMERO">
+       Chiamaci ↗</a>
 
-    <footer>
-      PRIMABISTUDIO · BRESCIA
-    </footer>
+  </div>
 
-  </main>
+  <footer>
+    <div class="footer-line"></div>
+    PRIMABISTUDIO · BRESCIA
+  </footer>
+
+</main>
 </body>
 </html>
-
