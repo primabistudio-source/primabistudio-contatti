@@ -18,129 +18,93 @@ body {
   color: #713943;
   font-family: Arial, sans-serif;
   min-height: 100vh;
-  padding: 30px 22px;
+  padding: 45px 24px;
 }
 
 .container {
-  max-width: 430px;
+  max-width: 420px;
   margin: auto;
   text-align: center;
 }
 
 .logo {
   font-family: Georgia, serif;
-  font-size: 46px;
+  font-size: 43px;
   font-style: italic;
-  letter-spacing: -2px;
-  margin-top: 45px;
   color: #713943;
-}
-
-.logo span {
-  color: #91b8c5;
+  margin: 25px 0 12px;
 }
 
 .subtitle {
-  font-size: 9px;
-  letter-spacing: 3px;
-  margin-top: 12px;
-  color: #806b5e;
+  color: #91b4c0;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  line-height: 1.8;
 }
 
-.decoration {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 9px;
-  margin: 36px auto 28px;
-}
-
-.decoration span {
+.separator {
+  width: 45px;
   height: 2px;
-  width: 35px;
-  background: #91b8c5;
-}
-
-.decoration i {
-  width: 8px;
-  height: 8px;
-  background: #713943;
-  transform: rotate(45deg);
+  background: #91b4c0;
+  margin: 38px auto;
 }
 
 h1 {
   font-family: Georgia, serif;
+  font-size: 31px;
   font-weight: normal;
-  font-size: 32px;
-  margin-bottom: 13px;
+  margin-bottom: 15px;
 }
 
 .description {
-  color: #806b5e;
+  color: #91aeb8;
   font-family: Georgia, serif;
   font-size: 15px;
-  line-height: 1.7;
-  margin-bottom: 32px;
-}
-
-.label {
-  display: inline-block;
-  background: #d7e5e6;
-  color: #536f78;
-  font-size: 9px;
-  letter-spacing: 2px;
-  padding: 9px 15px;
-  margin-bottom: 25px;
+  line-height: 1.8;
+  margin-bottom: 38px;
 }
 
 .links {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 13px;
 }
 
 .links a {
   display: flex;
   align-items: center;
-  justify-content: center;
-  min-height: 55px;
-  background: #713943;
-  color: #eee8dc;
+  gap: 17px;
+  min-height: 62px;
+  padding: 15px 20px;
+  border: 1px solid #713943;
+  color: #713943;
   text-decoration: none;
   font-size: 13px;
   letter-spacing: 1px;
-  transition: .25s;
-  border: 1px solid #713943;
+  text-align: left;
+  transition: .2s;
+}
+
+.links a svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  stroke: #713943;
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .links a:hover {
-  background: #91b8c5;
-  color: #713943;
-  border-color: #91b8c5;
-  transform: translateY(-2px);
-}
-
-.links a:nth-child(even) {
-  background: transparent;
-  color: #713943;
-}
-
-.links a:nth-child(even):hover {
   background: #d7e5e6;
 }
 
 footer {
-  margin-top: 45px;
-  color: #806b5e;
+  margin-top: 55px;
+  color: #91b4c0;
   font-size: 10px;
   letter-spacing: 2px;
-}
-
-.footer-line {
-  width: 30px;
-  height: 2px;
-  background: #91b8c5;
-  margin: 0 auto 15px;
 }
 </style>
 </head>
@@ -148,46 +112,70 @@ footer {
 <body>
 <main class="container">
 
-  <div class="logo">prima<span>bi</span>studio</div>
+  <!-- MARCHIO: DA SOSTITUIRE CON IL LOGO ORIGINALE -->
+
+  <div class="logo">primabistudio</div>
 
   <div class="subtitle">
     INTERIOR DESIGN · PROGETTAZIONE · RESTYLING
   </div>
 
-  <div class="decoration">
-    <span></span><i></i><span></span>
-  </div>
+  <div class="separator"></div>
 
   <h1>Restiamo in contatto.</h1>
 
   <p class="description">
-    Le idee prendono forma quando iniziano gli incontri.
+    Un nuovo modo di immaginare gli spazi.
     Scopri il nostro mondo e raccontaci il tuo progetto.
   </p>
 
-  <div class="label">SCOPRI · CONTATTA · IMMAGINA</div>
-
   <div class="links">
 
-    <a href="https://www.instagram.com/INSERISCI_PROFILO/"
-       target="_blank">Instagram ↗</a>
+    <a href="https://www.instagram.com/INSERISCI_PROFILO/" target="_blank">
+      <svg viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r=".7"/>
+      </svg>
+      <span>Instagram</span>
+    </a>
 
-    <a href="https://INSERISCI_IL_TUO_SITO.it"
-       target="_blank">Il nostro sito ↗</a>
+    <a href="https://INSERISCI_SITO.it" target="_blank">
+      <svg viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M3 12h18"/>
+        <path d="M12 3a14 14 0 0 1 0 18"/>
+        <path d="M12 3a14 14 0 0 0 0 18"/>
+      </svg>
+      <span>Il nostro sito web</span>
+    </a>
 
-    <a href="https://wa.me/39NUMERO"
-       target="_blank">Scrivici su WhatsApp ↗</a>
+    <a href="https://wa.me/39NUMERO" target="_blank">
+      <svg viewBox="0 0 24 24">
+        <path d="M20 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1-4.2A8.5 8.5 0 1 1 20 11.5Z"/>
+        <path d="M9 8.5c.5 2 2 3.5 4 4.5l1.5-1 2 1c-.5 2-2 2.5-4 2-3-1-5-3-5.5-6-.2-1 .5-2 2-2Z"/>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
 
     <a href="mailto:INSERISCI_EMAIL">
-       Inviaci un'email ↗</a>
+      <svg viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="1"/>
+        <path d="m3 7 9 7 9-7"/>
+      </svg>
+      <span>Email</span>
+    </a>
 
     <a href="tel:+39NUMERO">
-       Chiamaci ↗</a>
+      <svg viewBox="0 0 24 24">
+        <path d="M6 3h4l2 5-2.5 2a15 15 0 0 0 4.5 4.5l2-2.5 5 2v4c0 1-1 2-2 2A16 16 0 0 1 4 5c0-1 1-2 2-2Z"/>
+      </svg>
+      <span>Telefono</span>
+    </a>
 
   </div>
 
   <footer>
-    <div class="footer-line"></div>
     PRIMABISTUDIO · BRESCIA
   </footer>
 
