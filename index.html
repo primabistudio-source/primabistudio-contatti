@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f4eee5">
+
 <title>primabistudio | Contatti</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,29 +39,22 @@ body {
   margin: 0 auto;
 }
 
+/* LOGO PRINCIPALE */
+
 header {
   text-align: center;
   padding: 40px 0 25px;
 }
 
-.logo {
-  font-family: "Playfair Display", serif;
-  font-size: 43px;
-  font-weight: 500;
-  letter-spacing: -2px;
-  color: var(--burgundy);
+.logo-image {
+  display: block;
+  width: 100%;
+  max-width: 430px;
+  height: auto;
+  margin: 0 auto;
 }
 
-.logo span {
-  font-style: italic;
-}
-
-.subtitle {
-  color: var(--blue);
-  font-size: 9px;
-  letter-spacing: 2px;
-  margin-top: 12px;
-}
+/* DECORAZIONE */
 
 .decoration {
   display: flex;
@@ -82,6 +76,8 @@ header {
   background: var(--burgundy);
   transform: rotate(45deg);
 }
+
+/* INTRODUZIONE */
 
 .intro {
   text-align: center;
@@ -111,6 +107,8 @@ h1 {
   text-align: center;
   margin-bottom: 17px;
 }
+
+/* LINK */
 
 .links {
   display: flex;
@@ -163,7 +161,7 @@ h1 {
   height: 15px;
 }
 
-/* SCELTA WHATSAPP E TELEFONO */
+/* MENU CONTATTI */
 
 .contact-choice {
   display: flex;
@@ -217,6 +215,8 @@ h1 {
   background: rgba(169,189,194,.25);
 }
 
+/* FOOTER */
+
 .footer {
   text-align: center;
   margin-top: 42px;
@@ -241,30 +241,65 @@ h1 {
   margin-top: 8px;
 }
 
+/* MARCHIO PB IN BASSO */
+
+.footer-mark {
+  display: block;
+  width: 85px;
+  height: auto;
+  margin: 28px auto 0;
+  object-fit: contain;
+}
+
+/* SMARTPHONE */
+
 @media (max-width: 360px) {
-  .logo { font-size: 37px; }
-  h1 { font-size: 27px; }
-  body { padding: 25px 17px; }
+  .logo-image {
+    max-width: 100%;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  body {
+    padding: 25px 17px;
+  }
+
+  .footer-mark {
+    width: 72px;
+  }
 }
 </style>
 </head>
 
 <body>
+
 <main class="container">
 
+<!-- LOGO PRINCIPALE -->
+
 <header>
-  <div class="logo">prima<span>bi</span>studio.</div>
-  <div class="subtitle">
-    PROGETTAZIONE E ARREDAMENTO D'INTERNI
-  </div>
+  <img
+    src="logo-primabistudio.png"
+    alt="primabistudio - Progettazione e arredamento d'interni"
+    class="logo-image"
+  >
 </header>
 
+<!-- DECORAZIONE -->
+
 <div class="decoration">
-  <span></span><i></i><span></span>
+  <span></span>
+  <i></i>
+  <span></span>
 </div>
+
+<!-- INTRODUZIONE -->
 
 <section class="intro">
   <h1>Restiamo in contatto.</h1>
+
   <p class="description">
     Le idee prendono forma molto prima dei progetti.
     Scopri il nostro mondo e raccontaci il tuo.
@@ -275,121 +310,183 @@ h1 {
   SCOPRI · CONTATTA · IMMAGINA
 </div>
 
+<!-- CONTATTI -->
+
 <nav class="links">
 
 <!-- INSTAGRAM -->
+
 <a href="https://www.instagram.com/primabi.studio/"
-target="_blank">
+target="_blank" rel="noopener noreferrer">
+
 <svg viewBox="0 0 24 24">
 <rect x="3" y="3" width="18" height="18" rx="5"/>
 <circle cx="12" cy="12" r="4"/>
 <circle cx="17.5" cy="6.5" r=".7"/>
 </svg>
+
 <span class="link-text">Seguici su Instagram</span>
+
 <svg class="arrow" viewBox="0 0 24 24">
 <path d="M7 17 17 7M7 7h10v10"/>
 </svg>
+
 </a>
 
 <!-- SITO WEB -->
+
 <a href="https://primabistudio-source.github.io/Primabistudio/"
-target="_blank">
+target="_blank" rel="noopener noreferrer">
+
 <svg viewBox="0 0 24 24">
 <circle cx="12" cy="12" r="9"/>
 <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
 </svg>
+
 <span class="link-text">Visita il nostro sito</span>
+
 <svg class="arrow" viewBox="0 0 24 24">
 <path d="M7 17 17 7M7 7h10v10"/>
 </svg>
+
 </a>
 
-<!-- WHATSAPP CON SCELTA CONTATTO -->
+<!-- WHATSAPP -->
+
 <div class="contact-choice">
+
 <button type="button"
 onclick="toggleChoice('whatsapp-choice', this)"
 aria-expanded="false">
+
 <svg viewBox="0 0 24 24">
 <path d="M20 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1-4.2A8.5 8.5 0 1 1 20 11.5Z"/>
 <path d="M8 9c.7 2.8 2.2 4.3 5 5"/>
 </svg>
+
 <span class="link-text">WhatsApp</span>
+
 <svg class="arrow" viewBox="0 0 24 24">
 <path d="m6 9 6 6 6-6"/>
 </svg>
+
 </button>
 
 <div class="choice-list" id="whatsapp-choice">
-<a href="https://wa.me/393396553247" target="_blank">
+
+<a href="https://wa.me/393396553247"
+target="_blank" rel="noopener noreferrer">
 WhatsApp · Simona ↗
 </a>
-<a href="https://wa.me/393389979380" target="_blank">
+
+<a href="https://wa.me/393389979380"
+target="_blank" rel="noopener noreferrer">
 WhatsApp · Giada ↗
 </a>
+
 </div>
 </div>
 
 <!-- EMAIL -->
+
 <a href="mailto:primabistudio@gmail.com">
+
 <svg viewBox="0 0 24 24">
 <rect x="3" y="5" width="18" height="14" rx="1"/>
 <path d="m3 7 9 7 9-7"/>
 </svg>
+
 <span class="link-text">Scrivici un'email</span>
+
 <svg class="arrow" viewBox="0 0 24 24">
 <path d="M7 17 17 7M7 7h10v10"/>
 </svg>
+
 </a>
 
-<!-- TELEFONO CON SCELTA CONTATTO -->
+<!-- TELEFONO -->
+
 <div class="contact-choice">
+
 <button type="button"
 onclick="toggleChoice('phone-choice', this)"
 aria-expanded="false">
+
 <svg viewBox="0 0 24 24">
 <path d="M6 3h4l2 5-2.5 2a15 15 0 0 0 4.5 4.5l2-2.5 5 2v4c0 1-1 2-2 2A16 16 0 0 1 4 5c0-1 1-2 2-2Z"/>
 </svg>
+
 <span class="link-text">Telefono</span>
+
 <svg class="arrow" viewBox="0 0 24 24">
 <path d="m6 9 6 6 6-6"/>
 </svg>
+
 </button>
 
 <div class="choice-list" id="phone-choice">
-<a href="tel:+393396553247">Chiama Simona ↗</a>
-<a href="tel:+393389979380">Chiama Giada ↗</a>
+
+<a href="tel:+393396553247">
+Chiama Simona ↗
+</a>
+
+<a href="tel:+393389979380">
+Chiama Giada ↗
+</a>
+
 </div>
 </div>
 
 <!-- DOVE SIAMO -->
+
 <a href="https://www.google.com/maps/search/?api=1&query=Via+della+Stella+112%2C+25062+Concesio+BS"
-target="_blank">
+target="_blank" rel="noopener noreferrer">
+
 <svg viewBox="0 0 24 24">
 <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
 <circle cx="12" cy="10" r="2.5"/>
 </svg>
+
 <span class="link-text">Dove siamo</span>
+
 <svg class="arrow" viewBox="0 0 24 24">
 <path d="M7 17 17 7M7 7h10v10"/>
 </svg>
+
 </a>
 
 </nav>
 
+<!-- FOOTER E MARCHIO -->
+
 <footer class="footer">
-  <div class="footer-line"></div>
-  <p>DUE VISIONI, UN UNICO STUDIO CREATIVO.</p>
-  <p class="place">BRESCIA · ITALIA</p>
+
+<div class="footer-line"></div>
+
+<p>DUE VISIONI, UN UNICO STUDIO CREATIVO.</p>
+
+<p class="place">BRESCIA · ITALIA</p>
+
+<img
+  src="marchio-primabistudio.webp"
+  alt="Marchio PB primabistudio"
+  class="footer-mark"
+>
+
 </footer>
 
 </main>
 
+<!-- FUNZIONAMENTO MENU -->
+
 <script>
 function toggleChoice(id, button) {
+
   const menu = document.getElementById(id);
   const isOpen = menu.classList.toggle('open');
 
   button.setAttribute('aria-expanded', isOpen);
+
 }
 </script>
 
